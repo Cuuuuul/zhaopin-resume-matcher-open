@@ -1213,7 +1213,7 @@
     '*{box-sizing:border-box;font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif}',
     '.fab{position:fixed;right:24px;bottom:24px;border:0;border-radius:22px;padding:10px 16px;background:#2563eb;color:#fff;font-size:13px;cursor:pointer;box-shadow:0 6px 20px rgba(37,99,235,.35)}',
     '.fab:hover{background:#1d4ed8}',
-    '.panel{position:fixed;right:20px;bottom:76px;width:960px;max-width:calc(100vw - 40px);max-height:82vh;background:#fff;border-radius:12px;box-shadow:0 12px 48px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden;border:1px solid #e5e7eb}',
+    '.panel{position:fixed;right:20px;bottom:76px;width:1180px;max-width:calc(100vw - 40px);max-height:82vh;background:#fff;border-radius:12px;box-shadow:0 12px 48px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden;border:1px solid #e5e7eb}',
     '.panel[hidden]{display:none}',
     '.panel.mini{max-height:none}',
     '.panel.mini .bar,.panel.mini .bar2,.panel.mini .status,.panel.mini .wrap,.panel.mini .ft{display:none}',
