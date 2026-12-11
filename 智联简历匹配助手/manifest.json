@@ -1,0 +1,48 @@
+{
+  "manifest_version": 3,
+  "name": "智联简历匹配助手",
+  "version": "0.6.0",
+  "description": "在智联招聘企业端读取候选人卡片，按岗位 JD 做规则+大模型匹配评分，排序、标红并导出 Excel。",
+  "minimum_chrome_version": "109",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.zhaopin.com/*",
+    "https://open.bigmodel.cn/*",
+    "https://api.siliconflow.cn/*",
+    "https://api-inference.modelscope.cn/*",
+    "https://api.deepseek.com/*",
+    "https://ark.cn-beijing.volces.com/*",
+    "https://dashscope.aliyuncs.com/*",
+    "https://api.moonshot.cn/*",
+    "https://api.openai.com/*"
+  ],
+  "optional_host_permissions": [
+    "*://*/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.zhaopin.com/*"
+      ],
+      "js": [
+        "lib/xlsx.js",
+        "lib/presets.js",
+        "lib/rules.js",
+        "content/extract.js",
+        "content/panel.js"
+      ],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ],
+  "options_page": "options/options.html",
+  "action": {
+    "default_title": "智联简历匹配助手"
+  }
+}

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>智联简历匹配助手 · 设置</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>智联简历匹配助手</h1>
+      <p class="sub">配置大模型与岗位标准。保存后回到智联页面刷新即可生效。</p>
+    </div>
+    <div class="ver" id="ver"></div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>1. 大模型（可选）</h2>
+      <p class="hint">不填 Key 也能用：只做本地规则评分。填写后，匹配点/不匹配点由大模型生成，效果更接近真人 HR。</p>
+      <div class="grid">
+        <label class="wide">快速选择模型
+          <select id="apiPreset">
+            <option value="">自定义（自己填下面三项）</option>
+            <option value="glm">智谱 GLM-4.7-Flash（免费）</option>
+            <option value="siliconflow">硅基流动 GLM-Z1-9B（免费）</option>
+            <option value="deepseek">DeepSeek（付费，稳定）</option>
+            <option value="ark">火山方舟（需接入点 ID）</option>
+          </select>
+        </label>
+        <label>接口地址
+          <input id="apiBase" placeholder="https://api.example.com/v1">
+        </label>
+        <label>模型名
+          <input id="apiModel" placeholder="your-model-name">
+        </label>
+        <label class="wide">API Key
+          <input id="apiKey" type="password" placeholder="sk-...（只存在本机浏览器里）">
+        </label>
+        <label>并发数
+          <input id="concurrency" type="number" min="1" max="8" step="1">
+        </label>
+        <label class="inline">
+          <input id="useLLM" type="checkbox"> 默认启用大模型精评
+        </label>
+      </div>
+      <div class="row">
+        <button id="btnTest" class="secondary">测试连接</button>
+        <span id="testOut" class="out"></span>
+      </div>
+      <p class="hint">兼容 OpenAI 格式。请自行选择模型服务商并填写接口地址、模型名和 API Key；若用火山方舟，模型名填接入点 ID。</p>
+    </section>
+
+    <section class="card">
+      <h2>2. 岗位与筛选标准</h2>
+      <p class="hint">每个岗位一套 JD 和硬性条件。关键词一行一个，用 <code>|</code> 分隔同义词，例如 <code>合并报表|合并财务报表</code>。</p>
+      <div id="jobs"></div>
+      <div class="row">
+        <button id="btnAddJob" class="secondary">+ 新增岗位</button>
+        <button id="btnAutoAll" class="secondary">按 JD 批量提取关键词</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. 配置备份</h2>
+      <div class="row">
+        <button id="btnExportCfg" class="secondary">导出配置</button>
+        <button id="btnImportCfg" class="secondary">导入配置</button>
+        <input id="fileImport" type="file" accept="application/json" hidden>
+      </div>
+      <p class="hint">配置含 API Key，导出文件请勿外传。</p>
+    </section>
+  </main>
+
+  <footer>
+    <button id="btnSave" class="primary">保存全部</button>
+    <span id="saveOut" class="out"></span>
+  </footer>
+
+  <script src="../lib/presets.js"></script>
+  <script src="../lib/rules.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>

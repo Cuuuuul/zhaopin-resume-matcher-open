@@ -1,0 +1,11 @@
+.DS_Store
+*.zip
+*.crx
+*.pem
+*.key
+.env
+.env.*
+!.env.example
+node_modules/
+*config-backup*.json
+*diagnostic*.json
