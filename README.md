@@ -7,7 +7,7 @@
 [![Manifest V3](https://img.shields.io/badge/Manifest-V3-4285F4?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 [![Chrome 109+](https://img.shields.io/badge/Chrome-109%2B-34A853?logo=googlechrome&logoColor=white)](#兼容性)
 [![version](https://img.shields.io/badge/version-0.6.0-2563eb)](智联简历匹配助手/manifest.json)
-[![license](https://img.shields.io/badge/license-AGPL--3.0-orange)](LICENSE.md)
+[![license](https://img.shields.io/badge/license-AGPL--3.0-orange)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PR-welcome-brightgreen)](#参与)
 
 <a href="docs/images/insitu.png"><img src="docs/images/insitu.png" width="880" alt="在智联页面内的匹配面板"></a>
@@ -108,6 +108,7 @@
 - **状态变更要确认**：「导出 PDF」调用智联官方下载；「批量不合适」会改变候选人状态，执行前二次确认。
 - **无遥测**：不收集、不上报任何使用数据。
 - **节奏可控**：读详情有随机停顿，建议一次几十人、分批跑，不要高频刷新。
+- **个人信息合规**：简历属于个人信息，请确认你在**有合法处理依据**（招聘场景下的候选人授权、企业 HR 职责等）的前提下使用，并留意你所配置模型服务商的数据政策。
 
 ## 常见问题
 
@@ -186,7 +187,7 @@ Issue 和 PR 都欢迎。报 bug 时最有用的三样东西：**现象截图 + 
 
 ## 许可证
 
-[AGPL-3.0-only](LICENSE.md)。如果要在闭源产品、私有化部署或商业服务里使用而不承担 AGPL 的开源义务，需要另行取得[商业许可](COMMERCIAL_LICENSE.md)。
+[AGPL-3.0-only](LICENSE)（全文见 [`LICENSE`](LICENSE)，补充说明见 [`LICENSE.md`](LICENSE.md)）。如果要在闭源产品、私有化部署或商业服务里使用而不承担 AGPL 的开源义务，需要另行取得[商业许可](COMMERCIAL_LICENSE.md)。
 
 ---
 
